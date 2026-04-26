@@ -1,0 +1,6 @@
+
+{
+  "name": "Nexus-SOC: Global Threat Command",
+  "description": "Enterprise-grade Security Operations Center (SOC) dashboard for real-time threat detection and AI-augmented incident response.",
+  "requestFramePermissions": ["geolocation"]
+}
