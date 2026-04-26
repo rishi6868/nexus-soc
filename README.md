@@ -1,5 +1,10 @@
 # 🔐 Nexus SOC
 
+![GitHub repo size](https://img.shields.io/github/repo-size/rishi6868/nexus-soc)
+![GitHub stars](https://img.shields.io/github/stars/rishi6868/nexus-soc)
+![GitHub last commit](https://img.shields.io/github/last-commit/rishi6868/nexus-soc)
+![Tech](https://img.shields.io/badge/Stack-React%20%7C%20Python-blue)
+
 > AI-Powered Security Operations Center for Side-Channel Attack Detection
 
 ---
